@@ -1,0 +1,83 @@
+
+.features {
+  background-color: #f7f3ef;
+  padding: 70px 80px;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.heading h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: normal;
+  margin-bottom: 12px;
+}
+
+.heading p {
+  font-size: 14px;
+  color: #777;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background-color: white;
+  padding-bottom: 25px;
+}
+
+.card h3 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: normal;
+  margin: 20px 20px 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #777;
+  margin: 0 20px;
+  line-height: 1.5;
+}
+
+.image1,
+.image2,
+.image3 {
+  width: 100%;
+  height: 220px;
+  background-size: cover;
+  background-position: center;
+}
+
+.image1 {
+  background-image: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0');
+}
+
+.image2 {
+  background-image: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c');
+}
+
+.image3 {
+  background-image: url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea');
+}
+
+@media (max-width: 768px) {
+  .features {
+    padding: 50px 20px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .heading h2 {
+    font-size: 30px;
+  }
+}
